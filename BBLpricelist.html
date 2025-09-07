@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Price List</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+ 
+        <style>
+        body {
+            background-image: url("bblbackground.jpg");
+            background-size: cover;       /* make it fill the screen */
+            background-position: center;  /* center the image */
+            background-repeat: no-repeat; /* no tiling */
+            margin: 0;                    /* remove white borders */
+            height: 100vh;                /* full page height */
+            color: #D4AF37;               /* rich gold text */
+            position: relative;           /* impotant for overlay */
+            font-family: Arial, sans-serif;
+        }
+
+        /* overlay layer*/
+        body::before{
+            content: "";
+            position: absolute;
+            top: 0; left: 0;
+            width: 100%; height: 125%;
+            background-color: rgba(0, 0, 0, 0.6); /* black at 60% transparancy*/
+            z-index: 0; /* sits behind the text*/
+        }
+        
+        /* make sure text sits above overlay*/
+        h1, p {
+            position: relative;
+            z-index: 1;
+        }
+        .overlay {
+            position: fixed;            /* covers the screen even when scrolling */
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5);  /* semi-transparent black */
+            z-index: 1;                 /* behind content but above background */
+        }
+
+        .content {
+            position: relative;
+            z-index: 2;                 /* above overlay */
+            padding: 20px;              /* optional spacing */
+        }
+        
+        </style>
+
+        
+    </head>
+    <body>
+        <div class="overlay"></div> 
+        <div class="content">
+        
+        <p style="font-size:250%;">Price List</p>
+        <p style="font-size:180%;"><i>Hey Bestie!</i></p>
+        <p><h4>Here is a list of my services and their prices.<br>
+        I look forward to pampering you soon!</h4></p>
+        <ul>
+            <li>Full Glam Inluding Lases - R350</li>
+            <li>Full Gla, Excluding Lashes - R330</li>
+            <li>Full Glam With Pearls/Crystals - R380</li>
+            <li>Soft Glam Including Lashes - R320</li>
+            <li>Soft glam Excluding Lashes - R300</li>
+            <br>
+            <h4><i>SPECIALS</i></h4>
+            <li>Besties Special - 15% off</li>
+            <li>Full House Makeup And Installation - 20% off</li>
+        <br>
+        <h4><i>Contact Me</i></h4>
+        <!--<a href="https://wa.me/+27840377947" target="_blank"><i class="fab fa-whatsapp"></i></a> -->
+        <a href="https://instagram.com/beat_by_luu" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="https://tiktok.com/@beat_by_luu" target="_blank"><i class="fab fa-tiktok"></i></a>
+        <br>
+        <a href="indexBBL.html">Back to Homepage</a><br>
+        <a href="aboutBBL.html">About Me</a><br>
+        <a href="BBLpricelist.html">Price List</a>

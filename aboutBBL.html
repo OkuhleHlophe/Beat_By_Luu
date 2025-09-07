@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>About Me</title>
+		<link rel="stylesheet" href="style.css">
+		<style>
+		body {
+			background-image: url("bblbackground.jpg");
+			background-size: cover;       /* make it fill the screen */
+			background-position: center;  /* center the image */
+			background-repeat: no-repeat; /* no tiling */
+			margin: 0;                    /* remove white borders */
+			height: 100vh;                /* full page height */
+			color: #D4AF37;               /* rich gold text */
+		}
+		/* overlay layer*/
+		body::before{
+			content: "";
+			position: absolute;
+			top: 0; left: 0;
+			width: 100%; height: 100%;
+			background-color: rgba(0, 0, 0, 0.6); /* black at 60% transparancy*/
+			z-index: 0; /* sits behind the text*/
+		}
+		
+		/* make sure text sits above overlay*/
+		h1, p {
+			position: relative;
+			z-index: 1;
+		}
+		.overlay {
+			position: fixed;            /* covers the screen even when scrolling */
+			top: 0;
+			left: 0;
+			width: 100%;
+			height: 100%;
+			background: rgba(0, 0, 0, 0.5);  /* semi-transparent black */
+			z-index: 1;                 /* behind content but above background */
+		}
+
+		.content {
+			position: relative;
+			z-index: 2;                 /* above overlay */
+			padding: 20px;              /* optional spacing */
+		}
+		
+		</style>
+
+		
+	</head>
+	<body>
+		<div class="overlay"></div> 
+		<div class="content">
+		
+		<p style="font-size:250%;">About Me</p>
+		<p style="font-size:180%;"><i>Hey Bestie!</i></p>
+		<p><h4>I'm so glad you're finally here! My name is Ilungile but, my besties (yes you) call me Luu or Luh, whichever one you prefer.<br>
+		I am a self taught hairdresser and makeup artist with almost 10 years of experience.<br>I am a very kind and patient person who, ironically, just cannot wait to meet you in person.<br> So please feel free to book an appointment so that I can finally meet my bestie in person
+		<br>I look forward to meeting you soon!</h4></p>
+		<p><h5>Lots of love</h5></p>
+		<p><h5><i>Your new bestie, Luu</i></h5></p>
+		
+		<a href="https://www.instagram.com/beat_by_luu" target="_blank">Follow me on Instagram</a>
+		<br>
+		<a href="BBLpricelist.html">Price List</a>
+		<br>
+		<a href="indexBBL.html">Back to Homepage</a>
+		</div>
+	</body>
+</html>

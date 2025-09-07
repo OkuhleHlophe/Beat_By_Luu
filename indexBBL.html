@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="UTF-8">
+		<title>Beat By Luu</title>
+		
+		
+		<style>
+		body {
+			background-image: url("BBLback1.jpg");
+			background-size: cover;       
+			background-position: center;  /* center the image */
+			background-repeat: no-repeat; /* no tiling */
+			margin: 0;                    /* remove white borders */
+			height: 100vh;                /* full page height */
+			color: #D4AF37;               /* rich gold text */
+			position: relative;           /* impotant for overlay */
+			font-family: Arial, sans-serif;
+		}
+		
+		/* overlay layer*/
+		body::before{
+			content: "";
+			position: absolute;
+			top: 0; left: 0;
+			width: 100%; height: 100%;
+			background-color: rgba(0, 0, 0, 0.6); /* black at 60% transparancy*/
+			z-index: 0; /* sits behind the text*/
+		}
+		
+		/* make sure text sits above overlay*/
+		h1, p {
+			position: relative;
+			z-index: 1;
+		}
+		.overlay {
+			position: fixed;            /* covers the screen even when scrolling */
+			top: 0;
+			left: 0;
+			width: 100%;
+			height: 100%;
+			background: rgba(0, 0, 0, 0.5);  /* semi-transparent black */
+			z-index: 1;                 /* behind content but above background */
+		}
+
+		.content {
+			position: relative;
+			z-index: 2;                 /* above overlay */
+			padding: 20px;              /* optional spacing */
+		}
+
+		</style>
+
+	
+
+	</head>
+	<body>
+		<div class="overlay"></div>   <!-- new overlay -->
+		<div class="content">
+
+		<link rel="stylesheet" href="BBLstyle.css">
+		<p style="font-size:250%;">Homepage</p>
+		<p style="font-size:180%;">Welcome to my Website! Feel free to look around.</p>
+		<br>
+		<h4><i><p style="text-align: center;">"Creativity is your best makeup skill; don't be afraid to experiment."</p></i></h4>
+		<br>
+		
+		<a href="aboutBBL.html">About Me</a>
+		<br>
+		<a href="BBLpricelist.html">Price List</a>
+		</div>
+		
+	</body>
+</html>
